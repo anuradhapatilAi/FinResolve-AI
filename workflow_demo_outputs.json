@@ -1,0 +1,252 @@
+[
+  {
+    "complaint_id": "8571169",
+    "status": "processed",
+    "summary": "The customer is frustrated because despite multiple attempts and reports of issues, they are unable to receive or access their tax forms, loans, or confirmations from the bank's technical support team through various channels.",
+    "predicted_product": "Mortgage",
+    "model_confidence": 0.339,
+    "confidence_note": "raw model probability; not calibrated",
+    "risk_priority": "Low",
+    "risk_signals": [],
+    "assigned_department": "Mortgage Services",
+    "similar_historical_complaints": [
+      {
+        "complaint_id": "14272581",
+        "category": "Debt collection",
+        "issue": "Communication tactics",
+        "how_it_was_closed": "Closed with explanation",
+        "bm25_score": 182.0
+      },
+      {
+        "complaint_id": "8332630",
+        "category": "Credit card",
+        "issue": "Getting a credit card",
+        "how_it_was_closed": "Closed with explanation",
+        "bm25_score": 180.8
+      },
+      {
+        "complaint_id": "17525590",
+        "category": "Money transfers",
+        "issue": "Fraud or scam",
+        "how_it_was_closed": "Closed with explanation",
+        "bm25_score": 179.5
+      }
+    ],
+    "recommended_investigation_steps": [
+      "Review the account history related to the complaint",
+      "Confirm the facts the customer describes against internal records",
+      "Identify whether a fee, payment or servicing error occurred",
+      "Document findings before any response is sent"
+    ],
+    "suggested_customer_response": "Dear Customer,\nThank you for your patience and understanding. We are currently investigating your issue thoroughly. Our team will be in touch shortly to provide further updates.\nWe apologize for any inconvenience caused and appreciate your cooperation during our review process.\nBest regards, \nMortgage Services Team",
+    "human_review_required": true,
+    "human_review_reasons": [
+      "low classification confidence (0.34)"
+    ],
+    "note": "Draft for staff review only. Checklists and departments are illustrative.",
+    "actual_product": "Mortgage",
+    "complaint_text": "I have spent hours on the phone with this company trying to get them to send me my Form XXXX so that I can file my taxes, but have failed : - They say they mailed it to my house - twice - but they never did - When I log into my account, no loan appears. They have escalated this to their tech teams, but have not resolved - When I try to lookup my loan online, nothing comes up. This has also been reported to them - When they try to send the form via email, they use a secure messaging system that doesn't work ( it never sends the required confirmation email, no matter how many times"
+  },
+  {
+    "complaint_id": "11468666",
+    "status": "processed",
+    "summary": "The complainant requests validation of their debt according to the Fair Debt Collection Practices Act, providing details on what specific documentation they need from the bank.",
+    "predicted_product": "Debt collection",
+    "model_confidence": 0.518,
+    "confidence_note": "raw model probability; not calibrated",
+    "risk_priority": "Critical",
+    "risk_signals": [
+      "fraud"
+    ],
+    "assigned_department": "Fraud Investigation",
+    "similar_historical_complaints": [
+      {
+        "complaint_id": "12185435",
+        "category": "Debt collection",
+        "issue": "Written notification about debt",
+        "how_it_was_closed": "Closed with explanation",
+        "bm25_score": 678.5
+      },
+      {
+        "complaint_id": "12922078",
+        "category": "Debt collection",
+        "issue": "False statements or representation",
+        "how_it_was_closed": "Closed with non-monetary relief",
+        "bm25_score": 676.2
+      },
+      {
+        "complaint_id": "9883852",
+        "category": "Debt collection",
+        "issue": "Written notification about debt",
+        "how_it_was_closed": "Closed with explanation",
+        "bm25_score": 622.0
+      }
+    ],
+    "recommended_investigation_steps": [
+      "Verify the customer's identity through an approved channel",
+      "Review the disputed transactions and account access history",
+      "Consider protective measures on the account while the review is open",
+      "Record the case for compliance review"
+    ],
+    "suggested_customer_response": "Dear Customer,\nThank you for bringing this matter to our attention. We understand the importance of validating debts according to the Fair Debt Collection Practices Act (FDCPA). Our team is currently reviewing the details provided by you.\nWe will keep you updated on the status of the investigation and ensure that all necessary documentation is obtained to validate your claim. If there are any further questions or concerns, please do not hesitate to reach out.\nPlease rest assured that we value your feedback and aim to resolve this issue promptly while respecting your rights as a consumer.\nBest regards, [Your Name] - Bank Complaint Team",
+    "human_review_required": true,
+    "human_review_reasons": [
+      "low classification confidence (0.52)",
+      "critical risk priority"
+    ],
+    "note": "Draft for staff review only. Checklists and departments are illustrative.",
+    "actual_product": "Debt collection",
+    "complaint_text": "Validation of Debt Please note that this is not a refusal to pay off the account but a notice sent as per the Fair Debt Collection Practices Act ( F.D.C.P.A. ), 15 U.S.C. 1692 ( G ) Section 809 ( B ). This notice states that your claim is disputed and validation of the account is required. This notice is not a request for verification of the account or proof of my mailing address but a request for validation made pursuant to the F.D.C.P.A. laws. I humbly request that your agency/ office sends me valid proof of claim that I am legally obligated to pay you. Please provide me with the below mentioned items : * The amount you claim"
+  },
+  {
+    "complaint_id": "13814307",
+    "status": "processed",
+    "summary": "The complainant disputes unauthorized inquiries on their credit report as per the FCRA and has previously complained to the FTC about similar issues.",
+    "predicted_product": "Credit reporting",
+    "model_confidence": 0.951,
+    "confidence_note": "raw model probability; not calibrated",
+    "risk_priority": "Critical",
+    "risk_signals": [
+      "unauthorized"
+    ],
+    "assigned_department": "Fraud Investigation",
+    "similar_historical_complaints": [
+      {
+        "complaint_id": "14612063",
+        "category": "Credit reporting",
+        "issue": "Incorrect information on your report",
+        "how_it_was_closed": "Closed with non-monetary relief",
+        "bm25_score": 132.0
+      },
+      {
+        "complaint_id": "10204776",
+        "category": "Credit reporting",
+        "issue": "Incorrect information on your report",
+        "how_it_was_closed": "Closed with explanation",
+        "bm25_score": 123.1
+      },
+      {
+        "complaint_id": "13403101",
+        "category": "Credit reporting",
+        "issue": "Problem with a company's investigation into an existing problem",
+        "how_it_was_closed": "Closed with explanation",
+        "bm25_score": 122.7
+      }
+    ],
+    "recommended_investigation_steps": [
+      "Verify the customer's identity through an approved channel",
+      "Review the disputed transactions and account access history",
+      "Consider protective measures on the account while the review is open",
+      "Record the case for compliance review"
+    ],
+    "suggested_customer_response": "Dear Customer,\nThank you for bringing this matter to our attention. We are currently investigating your case as per your request under the Fair Credit Reporting Act. Our team will review all relevant documentation and take appropriate action.\nWe apologize for any inconvenience caused by these unauthorized inquiries. Please rest assured that we are taking steps to ensure such occurrences do not happen again.\nIf you need further assistance or have additional questions, please don't hesitate to contact us.\nBest regards,  \n[Your Name]  \nFraud Investigation Team",
+    "human_review_required": true,
+    "human_review_reasons": [
+      "critical risk priority"
+    ],
+    "note": "Draft for staff review only. Checklists and departments are illustrative.",
+    "actual_product": "Credit reporting",
+    "complaint_text": "I am writing to dispute several unauthorized inquiries on my credit report, in accordance with my rights under the Fair Credit Reporting Act ( FCRA ), specifically sections 611 ( 15 U.S.C. 1681i ), 609 ( 15 U.S.C. 1681g ), and 604 ( 15 U.S.C. 1681b ). I have previously submitted a formal complaint to the Federal Trade Commission ( FTC ) concerning unauthorized inquiries on my credit report. XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX"
+  },
+  {
+    "complaint_id": "8316787",
+    "status": "processed",
+    "summary": "Toyota Financial Services repeatedly misapplies payments on vehicles leased by the complainant, leading to fraudulent late fees and causing significant financial distress.",
+    "predicted_product": "Vehicle loan",
+    "model_confidence": 0.367,
+    "confidence_note": "raw model probability; not calibrated",
+    "risk_priority": "Critical",
+    "risk_signals": [
+      "fraud"
+    ],
+    "assigned_department": "Fraud Investigation",
+    "similar_historical_complaints": [
+      {
+        "complaint_id": "14272581",
+        "category": "Debt collection",
+        "issue": "Communication tactics",
+        "how_it_was_closed": "Closed with explanation",
+        "bm25_score": 185.5
+      },
+      {
+        "complaint_id": "8431577",
+        "category": "Mortgage",
+        "issue": "Trouble during payment process",
+        "how_it_was_closed": "Closed with explanation",
+        "bm25_score": 184.0
+      },
+      {
+        "complaint_id": "14806376",
+        "category": "Credit card",
+        "issue": "Problem with a purchase shown on your statement",
+        "how_it_was_closed": "Closed with monetary relief",
+        "bm25_score": 181.0
+      }
+    ],
+    "recommended_investigation_steps": [
+      "Verify the customer's identity through an approved channel",
+      "Review the disputed transactions and account access history",
+      "Consider protective measures on the account while the review is open",
+      "Record the case for compliance review"
+    ],
+    "suggested_customer_response": "Dear Customer,\nWe understand your frustration with Toyota Financial Services' handling of your lease payments. Our Fraud Investigation team is currently reviewing the matter thoroughly.\nPlease rest assured that we will keep you informed on our progress. We appreciate your patience and understanding during this process.\nThank you for bringing this issue to our attention.",
+    "human_review_required": true,
+    "human_review_reasons": [
+      "low classification confidence (0.37)",
+      "critical risk priority"
+    ],
+    "note": "Draft for staff review only. Checklists and departments are illustrative.",
+    "actual_product": "Vehicle loan",
+    "complaint_text": "At least 4 times in the last year. Toyota Financial Services has misapplied payments to one of the two vehicle we ( XXXX XXXX XXXXXXXX XXXX ) lease from them. Checks are sent every two weeks or so and the paystub clearly identifies the model and account number. Once misapplied, the billing system then adds fraudulent late fees. Then the phone calls start, and my CFO looks at me, and I say, its TFS misapplying payments, again... I used to think their AR dept. was just incompetent, but now since the problem repeats every couple of months it's likely that TFS just views this as a feature not a bug of its operations. Few people will be as tenacious in"
+  },
+  {
+    "complaint_id": "11641540",
+    "status": "processed",
+    "summary": "Cash App failed to adequately protect customers from address fraud and violated consumer rights by failing to follow proper dispute resolution procedures under federal laws.",
+    "predicted_product": "Money transfers",
+    "model_confidence": 0.995,
+    "confidence_note": "raw model probability; not calibrated",
+    "risk_priority": "Critical",
+    "risk_signals": [
+      "fraud"
+    ],
+    "assigned_department": "Fraud Investigation",
+    "similar_historical_complaints": [
+      {
+        "complaint_id": "11595253",
+        "category": "Money transfers",
+        "issue": "Other transaction problem",
+        "how_it_was_closed": "Closed with explanation",
+        "bm25_score": 296.3
+      },
+      {
+        "complaint_id": "11637399",
+        "category": "Money transfers",
+        "issue": "Other transaction problem",
+        "how_it_was_closed": "Closed with explanation",
+        "bm25_score": 295.6
+      },
+      {
+        "complaint_id": "11696143",
+        "category": "Money transfers",
+        "issue": "Other transaction problem",
+        "how_it_was_closed": "Closed with explanation",
+        "bm25_score": 292.4
+      }
+    ],
+    "recommended_investigation_steps": [
+      "Verify the customer's identity through an approved channel",
+      "Review the disputed transactions and account access history",
+      "Consider protective measures on the account while the review is open",
+      "Record the case for compliance review"
+    ],
+    "suggested_customer_response": "Dear Customer,\nThank you for bringing this matter to our attention. We understand your concerns regarding inadequate security measures and unfair practices by Cash App.\nThe Fraud Investigation Team is currently reviewing your case thoroughly. We assure you that we are committed to addressing your issues promptly and effectively.\nWe will keep you updated on the progress of our investigation and provide you with further information as needed. Please rest assured that we value your feedback and aim to resolve your concerns in accordance with applicable laws and regulations.\nShould you require any assistance during this process, please do not hesitate to contact us.\nBest regards, [Your Bank Name]",
+    "human_review_required": true,
+    "human_review_reasons": [
+      "critical risk priority"
+    ],
+    "note": "Draft for staff review only. Checklists and departments are illustrative.",
+    "actual_product": "Money transfers",
+    "complaint_text": "I am filing a complaint against cash app ( Block Inc. ) due to an adequate customer service and unfair practices, which violate the consumer, financial protection act ( CFPA ). Specifically, cash app fail to take timely and effective measures to prevent an address fraud on their platform, leaving my account, vulnerable and unprotected. Furthermore, their dispute resolution process was unfair and deceptive, as they did not comply with XXXX resolution requirements under the electronic fund transfer Act ( EFTA ) and regulation E. These actions have calls, significant inconvenience and financial loss, I seek appropriate redress for these violations."
+  }
+]

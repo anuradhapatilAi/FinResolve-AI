@@ -1,0 +1,102 @@
+=== TF-IDF + Logistic Regression ===
+                  precision    recall  f1-score   support
+
+    Bank account       0.73      0.82      0.77       150
+     Credit card       0.83      0.81      0.82       150
+Credit reporting       0.75      0.83      0.79       150
+ Debt collection       0.79      0.76      0.78       150
+ Money transfers       0.82      0.77      0.79       150
+        Mortgage       0.92      0.90      0.91       150
+    Student loan       0.97      0.95      0.96       150
+    Vehicle loan       0.86      0.81      0.83       150
+
+        accuracy                           0.83      1200
+       macro avg       0.83      0.83      0.83      1200
+    weighted avg       0.83      0.83      0.83      1200
+
+
+=== BiLSTM ===
+                  precision    recall  f1-score   support
+
+    Bank account       0.70      0.69      0.69       150
+     Credit card       0.77      0.75      0.76       150
+Credit reporting       0.77      0.74      0.76       150
+ Debt collection       0.65      0.74      0.69       150
+ Money transfers       0.72      0.77      0.74       150
+        Mortgage       0.93      0.82      0.87       150
+    Student loan       0.89      0.90      0.90       150
+    Vehicle loan       0.80      0.79      0.80       150
+
+        accuracy                           0.78      1200
+       macro avg       0.78      0.78      0.78      1200
+    weighted avg       0.78      0.78      0.78      1200
+
+
+=== BM25 nearest-neighbour vote (k=5) ===
+                  precision    recall  f1-score   support
+
+    Bank account       0.59      0.69      0.64       150
+     Credit card       0.71      0.66      0.69       150
+Credit reporting       0.69      0.82      0.75       150
+ Debt collection       0.73      0.61      0.67       150
+ Money transfers       0.77      0.73      0.75       150
+        Mortgage       0.72      0.76      0.74       150
+    Student loan       0.85      0.85      0.85       150
+    Vehicle loan       0.77      0.68      0.72       150
+
+        accuracy                           0.72      1200
+       macro avg       0.73      0.73      0.72      1200
+    weighted avg       0.73      0.72      0.72      1200
+
+
+=== LLM zero-shot ===
+                  precision    recall  f1-score   support
+
+    Bank account       0.68      0.57      0.62        30
+     Credit card       0.55      0.60      0.57        30
+Credit reporting       0.29      0.93      0.44        30
+ Debt collection       0.25      0.10      0.14        30
+ Money transfers       0.82      0.47      0.60        30
+        Mortgage       0.80      0.53      0.64        30
+    Student loan       0.94      0.57      0.71        30
+    Vehicle loan       0.94      0.50      0.65        30
+
+       micro avg       0.54      0.53      0.53       240
+       macro avg       0.66      0.53      0.55       240
+    weighted avg       0.66      0.53      0.55       240
+
+
+=== LLM few-shot (8 fixed examples) ===
+                  precision    recall  f1-score   support
+
+    Bank account       0.67      0.40      0.50        30
+     Credit card       0.70      0.63      0.67        30
+Credit reporting       0.30      0.90      0.45        30
+ Debt collection       0.19      0.17      0.18        30
+ Money transfers       0.54      0.50      0.52        30
+        Mortgage       0.78      0.47      0.58        30
+    Student loan       1.00      0.57      0.72        30
+    Vehicle loan       0.93      0.47      0.62        30
+
+       micro avg       0.52      0.51      0.51       240
+       macro avg       0.64      0.51      0.53       240
+    weighted avg       0.64      0.51      0.53       240
+
+
+=== LLM retrieval few-shot (5 BM25 examples) ===
+                  precision    recall  f1-score   support
+
+    Bank account       0.50      0.23      0.32        30
+     Credit card       0.67      0.67      0.67        30
+Credit reporting       0.29      0.80      0.42        30
+ Debt collection       0.35      0.43      0.39        30
+ Money transfers       0.65      0.37      0.47        30
+        Mortgage       0.76      0.53      0.63        30
+    Student loan       0.95      0.67      0.78        30
+    Vehicle loan       0.93      0.43      0.59        30
+
+       micro avg       0.52      0.52      0.52       240
+       macro avg       0.64      0.52      0.53       240
+    weighted avg       0.64      0.52      0.53       240
+
+
