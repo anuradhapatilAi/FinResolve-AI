@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinResolve AI</title>
+<meta name="claude:search" content="FinResolve AI is a complaint triage desk for banking complaints. Paste a customer complaint to get its product category, risk priority, department, similar past complaints and a reply draft, or browse an inbox of 1,200 already-triaged CFPB complaints. Also shows model performance charts and complaint volume. A text classification demo with a sidebar, a letter view and bar charts.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="mast">
+  <div class="mast-in">
+    <a class="brand" href="#inbox">FinResolve <span>AI</span></a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#inbox" data-nav="inbox">Inbox <b id="nav-review"></b></a></li>
+      <li><a href="#performance" data-nav="performance">Performance</a></li>
+      <li><a href="#volume" data-nav="volume">Volume</a></li>
+      <li><a href="#how-it-works" data-nav="how-it-works">How it works</a></li>
+    </ul></nav>
+    <a class="cta" href="#new-complaint" data-nav="new-complaint">Triage a complaint</a>
+  </div>
+  <div class="ticker" id="ticker" hidden></div>
+</header>
+<main id="view" tabindex="-1"><h1>Complaint desk</h1><p class="loading" id="load-step">Loading the model…</p></main>
+<p class="foot">FinResolve AI supports staff. A person makes every decision that affects a customer. Built by Anuradha Patil for BIA 667 at Stevens Institute of Technology.</p>
+<div id="tip" role="tooltip" hidden></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
