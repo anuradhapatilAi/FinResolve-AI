@@ -37,8 +37,5 @@ The system incorporates confidence-based human review. Risk prioritization requi
 
 Anuradha Patil
 
-M.S. in Business Analytics & AI
-
-Stevens Institute of Technology
 
 Academic Project — December 2026
